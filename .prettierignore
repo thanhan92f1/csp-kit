@@ -1,0 +1,8 @@
+dist/
+coverage/
+out/
+node_modules/
+CHANGELOG.md
+*.md
+.github/
+release/

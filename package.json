@@ -1,0 +1,65 @@
+{
+  "name": "csp-kit",
+  "version": "0.1.0",
+  "description": "Content-Security-Policy parser, serializer, typed builder, merger and evaluator (unsafe-inline/eval, wildcards, object-src, base-uri, nonces, hashes, strict-dynamic). Library + CLI, zero runtime dependencies.",
+  "keywords": [
+    "csp",
+    "content-security-policy",
+    "security-headers",
+    "xss",
+    "lint",
+    "nonce",
+    "strict-dynamic",
+    "web-security"
+  ],
+  "license": "MIT",
+  "author": "Nguyen Thanh An",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thanhan92f1/csp-kit.git"
+  },
+  "bugs": "https://github.com/thanhan92f1/csp-kit/issues",
+  "homepage": "https://github.com/thanhan92f1/csp-kit#readme",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "csp-kit": "./dist/bin.js"
+  },
+  "files": [
+    "dist",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "bundle": "node scripts/bundle.mjs",
+    "test": "vitest run",
+    "coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.20.0",
+    "@types/node": "^20.17.0",
+    "@vitest/coverage-v8": "3.2.4",
+    "esbuild": "^0.25.0",
+    "eslint": "^9.20.0",
+    "prettier": "^3.4.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.30.0",
+    "vitest": "3.2.4"
+  }
+}
